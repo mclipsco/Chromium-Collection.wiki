@@ -1,4 +1,4 @@
-## Welcome to the Chromium-links wiki!
+## Welcome to the Chromium Collection
 
 
 ## Lifecycle
