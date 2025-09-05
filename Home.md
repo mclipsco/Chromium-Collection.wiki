@@ -7,6 +7,16 @@ https://endoflife.date/electron
 https://stack.watch/product/google/chrome/
 
 
+## Docs
+
+https://developer.chrome.com/release-notes
+
+https://developer.chrome.com/docs/crux
+
+https://cruxvis.withgoogle.com/#/
+
+
+
 ## **CVEs**
 https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=chromium&field_date_added_wrapper=year&field_cve=&sort_by=field_date_added&items_per_page=20&url=
 
