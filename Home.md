@@ -3,6 +3,7 @@
 
 ## Lifecycle
 https://endoflife.date/electron
+
 https://stack.watch/product/google/chrome/
 
 
@@ -16,8 +17,13 @@ https://nvd.nist.gov/vuln/detail/CVE-2025-4664
 
 ## Releases
 https://chromereleases.googleblog.com/
+
 https://blog.chromium.org/
+
 https://chromiumdash.appspot.com/releases?platform=Windows
+
 https://www.chromium.org/Home/chromium-security/
+
 https://chromereleases.googleblog.com/search/label/LTS
+
 
