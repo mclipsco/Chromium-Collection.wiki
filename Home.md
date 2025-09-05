@@ -24,6 +24,8 @@ https://chromiumdash.appspot.com/releases?platform=Windows
 
 https://www.chromium.org/Home/chromium-security/
 
+https://www.chromium.org/Home/chromium-security/quarterly-updates/
+
 https://chromereleases.googleblog.com/search/label/LTS
 
 
